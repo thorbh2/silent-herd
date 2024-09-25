@@ -4,3 +4,4 @@
 - 2024-09-21: add batch mint support
 - 2024-09-21: clean up unused imports
 - 2024-09-24: document deployment steps
+- 2024-09-25: optimize tokenURI loop
