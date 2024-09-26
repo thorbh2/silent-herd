@@ -7,3 +7,4 @@
 - 2024-09-25: optimize tokenURI loop
 - 2024-09-26: add collection config
 - 2024-09-26: refactor contract for gas efficiency
+- 2024-09-26: configure hardhat network
