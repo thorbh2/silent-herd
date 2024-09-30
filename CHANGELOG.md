@@ -8,3 +8,4 @@
 - 2024-09-26: add collection config
 - 2024-09-26: refactor contract for gas efficiency
 - 2024-09-26: configure hardhat network
+- 2024-09-30: add metadata generation script
