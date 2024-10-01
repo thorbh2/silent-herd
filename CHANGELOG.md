@@ -9,3 +9,4 @@
 - 2024-09-26: refactor contract for gas efficiency
 - 2024-09-26: configure hardhat network
 - 2024-09-30: add metadata generation script
+- 2024-10-01: wire up wallet connect
